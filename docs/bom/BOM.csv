@@ -1,0 +1,35 @@
+Item,Part Number,Description,Material,Qty,Unit Mass (g),Total Mass (g),Source,Unit Cost (USD),Total Cost (USD),Notes
+1,AG-P01,Mounting Plate,PETG-CF (printed),1,65,65,Printed,,,"185×130×8mm; 4× M5 heat-set; 4× M4 heat-set"
+2,AG-P02,Vertical Mast,PETG-CF (printed),1,45,45,Printed,,,"80×50×85mm hollow; M4 pattern top and bottom"
+3,AG-P03,Pivot Hub,PETG-CF (printed),1,30,30,Printed,,,"Center node; accepts inner boom both sides; manifold mount face"
+4,AG-P04,Inner Boom Arm,PETG-CF (printed),2,40,80,Printed,,,"250×22×14mm hollow section; hinge boss at 250mm end"
+5,AG-P05,Outer Boom Arm,PETG-CF (printed),2,45,90,Printed,,,"200×22×14mm hollow section; nozzle boss at tip; internal hose channel"
+6,AG-P06,Hinge Knuckle Assembly,PETG-CF (printed),2,20,40,Printed,,,"3-knuckle; accepts Ø4 pin; hard stop boss at 0°"
+7,AG-P07,Manifold Block,PETG (printed),1,35,35,Printed,,,"90×60×40mm; 1× inlet barb; 5× outlet push-fit seats; printed PETG for chem compat"
+8,AG-P08,Nozzle Holder Body,PETG (printed),5,10,50,Printed,,,"55×30×25mm; accepts TeeJet TP110 tip; 6mm push-fit inlet; 15° fixed angle"
+9,AG-P09,Hose Guide Clip,PETG (printed),8,3,24,Printed,,,"Snap-fit to 22mm boom OD; guides 6mm tubing"
+10,AG-P10,Boom Tip Cap,PETG (printed),2,3,6,Printed,,,"Press-fit cap for outer boom open end; strain relief for hose exit"
+11,HW-01,M5×16 SHCS,304 Stainless,4,1.5,6,McMaster-Carr,0.45,1.80,"Dorsal mount; torque 3.5 N·m"
+12,HW-02,M5 Heat-Set Insert (short),Brass,4,0.8,3.2,McMaster-Carr,0.35,1.40,"Voron-style; 5.8mm OD × 6mm L"
+13,HW-03,M4×20 SHCS,304 Stainless,8,1.0,8,McMaster-Carr,0.35,2.80,"Mast-to-plate; hub-to-mast; torque 2.0 N·m"
+14,HW-04,M4×12 SHCS,304 Stainless,12,0.7,8.4,McMaster-Carr,0.30,3.60,"Boom clamp at hub; 4 per boom side"
+15,HW-05,M4 Nylock Nut,304 Stainless,8,0.5,4,McMaster-Carr,0.25,2.00,"Hinge pin retention; boom clamp lock"
+16,HW-06,M4 Heat-Set Insert,Brass,12,0.6,7.2,McMaster-Carr,0.30,3.60,"All M4 print bores"
+17,HW-07,M3×16 SHCS,304 Stainless,10,0.4,4,McMaster-Carr,0.25,2.50,"Nozzle holders; hose clips"
+18,HW-08,M3 Heat-Set Insert,Brass,20,0.3,6,McMaster-Carr,0.20,4.00,"All M3 print bores"
+19,HW-09,Hinge Pin Ø4×60mm,304 Stainless,2,3.8,7.6,McMaster-Carr,1.20,2.40,"Fold joint pin; ground finish; Ø4h6"
+20,HW-10,6mm Push-Fit Straight,Brass/PP,10,3.5,35,Festo NPQM,1.50,15.00,"Manifold outlets and nozzle inlets"
+21,HW-11,6mm Push-Fit Elbow 90°,Brass/PP,4,4.0,16,Festo NPQM,1.80,7.20,"Boom-to-nozzle transitions at tips"
+22,HW-12,6mm Push-Fit Tee,Brass/PP,4,4.5,18,Festo NPQM,2.00,8.00,"Fluid distribution at hinge points"
+23,HW-13,6mm OD LDPE Tubing,LDPE,2500mm,0.013,32.5,McMaster-Carr,0.80/m,2.00,"Fluid distribution; cut to length on assembly"
+24,HW-14,TeeJet TP11004 Flat-Fan Tip,Polypropylene,5,8,40,TeeJet Technologies,3.50,17.50,"110° flat-fan; 0.4 GPM @ 40 PSI; standard agricultural"
+25,HW-15,1/4 NPT Barb Fitting (inlet),Polypropylene,1,5,5,McMaster-Carr,2.50,2.50,"Manifold inlet; connects to external pump hose"
+26,HW-16,PTFE Tape Roll,PTFE,1 roll,5,5,Hardware store,1.50,1.50,"Fitting sealing"
+27,HW-17,3mm Steel Ball (detent),Steel,4,0.1,0.4,McMaster-Carr,0.10,0.40,"Fold detent; seated in hinge knuckle"
+28,HW-18,M3×8 Grub Screw (ball retainer),Steel,4,0.2,0.8,McMaster-Carr,0.20,0.80,"Compresses spring behind detent ball"
+29,HW-19,Compression Spring Ø2.5×8mm,Steel,4,0.3,1.2,McMaster-Carr,0.30,1.20,"Detent spring behind steel ball"
+,,,,,,,,,,
+,,PRINTED PARTS SUBTOTAL,,,,465,,,
+,,HARDWARE SUBTOTAL,,,,217.3,,,
+,,GRAND TOTAL (excl. fluid filling),,,,682.3,,78.70,
+,,NOTE: Fluid mass when fully filled (2.5m × 6mm OD × 4mm ID tubing + manifold vol ≈ 40 mL),,,,,40g estimated,,,
